@@ -1,5 +1,7 @@
 ﻿# Secure Edge-Intelligent Embedded IoT Healthcare Prototype
 
+**Live Wokwi Simulation:** [Run ESP32 Edge AI Demo](https://wokwi.com/projects/484200376827669505)
+
 A student research prototype comparing **Edge-only** vs. **Cloud-only** physiological anomaly detection on an **ESP32**, built and benchmarked using **Wokwi** and **Python**.
 
 > **Disclaimer:** This is a student engineering prototype using simulated/replayed physiological values for architectural benchmarking—**not** a clinical diagnostic device.
@@ -39,3 +41,4 @@ During testing, the pure **Logistic Regression** model caught high heart rate / 
 - Replace replayed test arrays with public PhysioNet/Kaggle ECG & PPG datasets and TensorFlow Lite Micro (`INT8`).
 - Measure true hardware power draw (`mJ/inference`) and real-world Wi-Fi TLS handshake overhead on a physical ESP32 + MAX30102.
 - Explore federated learning for privacy-preserving multi-node updates.
+
