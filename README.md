@@ -42,3 +42,7 @@ During testing, the pure **Logistic Regression** model caught high heart rate / 
 - Measure true hardware power draw (`mJ/inference`) and real-world Wi-Fi TLS handshake overhead on a physical ESP32 + MAX30102.
 - Explore federated learning for privacy-preserving multi-node updates.
 
+
+## Wokwi Simulation Demo
+![Wokwi ESP32 Anomaly Demo](results/wokwi_anomaly_demo.png)
+
