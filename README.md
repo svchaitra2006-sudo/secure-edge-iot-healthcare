@@ -1,4 +1,4 @@
-# Secure Edge-Intelligent Embedded IoT Healthcare Prototype
+﻿# Secure Edge-Intelligent Embedded IoT Healthcare Prototype
 
 A student research prototype comparing **Edge-only** vs. **Cloud-only** physiological anomaly detection on an **ESP32**, built and benchmarked using **Wokwi** and **Python**.
 
